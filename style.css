@@ -1,0 +1,108 @@
+:root {
+  --bg-color: #0f172a;
+  --text-color: #f8fafc;
+  --card-color: #1e293b;
+  --button-color: #3b82f6;
+  --button-hover: #2563eb;
+}
+
+body.light {
+  --bg-color: #f1f5f9;
+  --text-color: #0f172a;
+  --card-color: #ffffff;
+  --button-color: #16a34a;
+  --button-hover: #15803d;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background: var(--bg-color);
+  color: var(--text-color);
+  transition: 0.3s;
+}
+
+.container {
+  background: var(--card-color);
+  padding: 20px;
+  border-radius: 16px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.4);
+  width: 370px;
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+input[type="number"] {
+  width: 60px;
+  padding: 5px;
+  margin: 8px 0;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+}
+
+label {
+  display: block;
+  margin: 6px 0;
+  text-align: left;
+  font-size: 14px;
+}
+
+button {
+  margin-top: 15px;
+  padding: 10px 20px;
+  border: none;
+  background: var(--button-color);
+  color: white;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: bold;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: var(--button-hover);
+}
+
+#password {
+  margin-top: 15px;
+  background: #334155;
+  padding: 12px;
+  border-radius: 8px;
+  font-weight: bold;
+  word-wrap: break-word;
+  min-height: 40px;
+}
+
+.strength {
+  margin-top: 10px;
+  height: 8px;
+  border-radius: 5px;
+  background: #475569;
+  overflow: hidden;
+}
+
+.strength-bar {
+  height: 100%;
+  width: 0%;
+  transition: 0.3s;
+}
+
+.theme-toggle {
+  margin-top: 15px;
+  background: transparent;
+  border: 1px solid var(--text-color);
+  color: var(--text-color);
+}
+
+.footer {
+  margin-top: 20px;
+  font-size: 13px;
+  color: var(--text-color);
+  opacity: 0.8;
+}
